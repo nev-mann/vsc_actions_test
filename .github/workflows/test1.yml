@@ -85,9 +85,10 @@ jobs:
                 echo "Brak trafienia w cache — pobieram z: $NFT_URL"
                 curl -fL "$NFT_URL" -o "$NFT_DIR/$NFT_FILE"
                 ls -lh "$NFT_DIR"
-                  - name: Wyświetl listę plików po checkout
-                    run: ls -la
-                    
+                
+            - name: Wyświetl listę plików po checkout
+              run: ls -la
+
             - name: Testujemy zmienne input
               run: | 
                 echo "Wybrałeś klienta: $KLIENT"
